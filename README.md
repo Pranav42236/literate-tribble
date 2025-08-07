@@ -1,2 +1,3 @@
 # literate-tribble
-An basic Countdown Timer Application on android studio using java 
+An Countdown Timer Application on android studio using java, an academic project for the subject java 
+
